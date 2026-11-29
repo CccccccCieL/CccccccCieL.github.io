@@ -10,7 +10,9 @@
     Last updated: {{ 'now' | date: '%B %d, %Y' }}.
   {% endif %}
 {% endcapture %}
-
+  {% if site.bangboo_enabled %}
+    {% include bangboo.liquid %}
+  {% endif %}
 {% if site.footer_fixed %}
   <footer class="fixed-bottom" role="contentinfo">
     <div class="container mt-0">

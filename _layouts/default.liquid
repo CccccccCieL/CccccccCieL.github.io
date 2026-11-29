@@ -47,6 +47,11 @@
       {% endif %}
     </div>
 
+    <!-- Bangboo Web Pet -->
+    {% if site.bangboo_enabled %}
+      {% include bangboo.liquid %}
+    {% endif %}
+
     <!-- Footer -->
     {% include footer.liquid %}
 

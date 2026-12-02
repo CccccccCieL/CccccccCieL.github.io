@@ -670,3 +670,9 @@ jsonresume:
   - languages
   - interests
   - references
+
+# 1118 website integration (recording is opt-in and gated by backend availability)
+bangboo_enabled: true
+# 1118 character selection
+bangboo_skin: bangboo
+bangboo_recording_enabled: true

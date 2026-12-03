@@ -278,17 +278,10 @@ let determineThemeSetting = () => {
 // Determine the computed theme, which can be "dark" or "light". If the theme setting is
 // "system", the computed theme is determined based on the user's system preference.
 let determineComputedTheme = () => {
-  let themeSetting = determineThemeSetting();
-  if (themeSetting == "system") {
-    const userPref = window.matchMedia;
-    if (userPref && userPref("(prefers-color-scheme: dark)").matches) {
-      return "dark";
-    } else {
-      return "light";
-    }
-  } else {
-    return themeSetting;
-  }
+  const setting = determineThemeSetting();
+  if (setting !== "system") return setting;
+  const hour = new Date().getHours();
+  return hour >= 8 && hour < 17 ? "light" : "dark";
 };
 
 let initTheme = () => {
@@ -340,3 +333,43 @@ let updateCalendarUrl = () => {
     iframe.src = getCalendarUrl(iframe.dataset.calendarId, iframe.dataset.timezone || "UTC");
   }
 };
+
+
+// SUNBRINGER_AUTO_CLOCK
+
+function sunbringerRefresh() {
+  const setting = determineThemeSetting();
+  const expected = determineComputedTheme();
+  const root = document.documentElement;
+
+  if (setting === "system" &&
+      root.getAttribute("data-theme") !== expected) {
+    applyTheme();
+  }
+
+  const button = document.getElementById("light-toggle");
+  if (button) {
+    const label = setting === "system"
+      ? "Auto (08:00-17:00 Day)"
+      : setting === "light" ? "Day" : "Night";
+
+    button.title = "Theme: " + label +
+      ". Click to change.";
+    button.setAttribute("aria-label", button.title);
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  sunbringerRefresh();
+
+  document.getElementById("light-toggle")
+    ?.addEventListener("click", sunbringerRefresh);
+
+  window.setInterval(sunbringerRefresh, 15000);
+});
+
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) sunbringerRefresh();
+});
+
+window.addEventListener("focus", sunbringerRefresh);

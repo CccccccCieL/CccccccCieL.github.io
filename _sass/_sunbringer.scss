@@ -144,3 +144,101 @@ footer a:hover {
     transition-duration: 0s !important;
   }
 }
+
+/* Sunbringer - A blessing for every visitor */
+
+.sunbringer-blessing {
+  clear: both;
+  display: flex;
+  justify-content: center;
+  margin: 2rem auto 2.5rem;
+  padding: 1.25rem 0.75rem;
+  text-align: center;
+}
+
+.sunbringer-blessing-poem {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  padding: 1rem 1.75rem;
+}
+
+.sunbringer-blessing-poem p {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: clamp(0.95rem, 2.5vw, 1.15rem);
+  font-weight: 400;
+  line-height: 1.9;
+  color: #35465D;
+}
+
+.sunbringer-star {
+  position: absolute;
+  width: 17px;
+  height: 24px;
+  pointer-events: none;
+  clip-path: polygon(
+    50% 0%, 62% 35%, 100% 50%,
+    62% 65%, 50% 100%, 38% 65%,
+    0% 50%, 38% 35%
+  );
+}
+
+.sunbringer-star-blue {
+  top: 0;
+  left: 0;
+  background: linear-gradient(
+    135deg,
+    #E7F7FF 0%,
+    #91CFE3 48%,
+    #5598BE 100%
+  );
+}
+
+.sunbringer-star-gold {
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(
+    135deg,
+    #FFF5CB 0%,
+    #F9DF89 48%,
+    #B6A18A 100%
+  );
+}
+
+html[data-theme="dark"] .sunbringer-blessing-poem p {
+  color: #E9E3E8;
+}
+
+html[data-theme="dark"] .sunbringer-star-blue {
+  background: linear-gradient(
+    135deg, #D3F2FF, #91CFE3, #5598BE
+  );
+}
+
+html[data-theme="dark"] .sunbringer-star-gold {
+  background: linear-gradient(
+    135deg, #FFF5CB, #F9DF89, #C5A65D
+  );
+}
+
+@media (max-width: 575px) {
+  .sunbringer-blessing {
+    margin: 1.5rem auto 2rem;
+    padding: 0.75rem 0;
+  }
+
+  .sunbringer-blessing-poem {
+    padding: 1rem 1.1rem;
+  }
+
+  .sunbringer-blessing-poem p {
+    font-size: 0.95rem;
+  }
+
+  .sunbringer-star {
+    width: 13px;
+    height: 19px;
+  }
+}

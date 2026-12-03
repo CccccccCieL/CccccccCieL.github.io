@@ -20,3 +20,15 @@ latest_posts:
 ---
 
 I am a PhD candidate in Accounting at the Erasmus School of Economics, Erasmus University Rotterdam. My research focuses on corporate disclosure, with an emphasis on applying data science methods, including machine learning, natural language processing (NLP), and econometrics, to archival financial and economic data.
+
+<div class="sunbringer-blessing">
+  <div class="sunbringer-blessing-poem">
+    <span class="sunbringer-star sunbringer-star-blue" aria-hidden="true"></span>
+    <p>
+      May you wander far and free,<br>
+      with peaceful steps and eyes to see,<br>
+      and find new wonders endlessly.
+    </p>
+    <span class="sunbringer-star sunbringer-star-gold" aria-hidden="true"></span>
+  </div>
+</div>

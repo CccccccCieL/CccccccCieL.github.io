@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Candidate in Accounting, Auditing & Control <a href='https://www.eur.nl/ese'>Erasmus School of Economics</a>, Erasmus University Rotterdam
+subtitle: PhD Candidate in Accounting, Auditing & Control<br> <a href='https://www.eur.nl/ese'>Erasmus School of Economics</a>, Erasmus University Rotterdam
 
 profile:
   align: right
@@ -19,16 +19,23 @@ latest_posts:
   enabled: false
 ---
 
-I am a PhD candidate in Accounting at the Erasmus School of Economics, Erasmus University Rotterdam. My research focuses on corporate disclosure, with an emphasis on applying data science methods, including machine learning, natural language processing (NLP), and econometrics, to archival financial and economic data.
-
-<div class="sunbringer-blessing">
-  <div class="sunbringer-blessing-poem">
-    <span class="sunbringer-star sunbringer-star-blue" aria-hidden="true"></span>
-    <p>
-      May you wander far and free,<br>
-      with peaceful steps and eyes to see,<br>
-      and find new wonders endlessly.
-    </p>
-    <span class="sunbringer-star sunbringer-star-gold" aria-hidden="true"></span>
-  </div>
+<div class="sunbringer-profile">
+  <hr>
+  <p>
+    <strong>Research Interests:</strong>
+    Corporate disclosure, non-financial reporting, and disclosure measurement.
+  </p>
+  <p>
+    <strong>Research Methods:</strong>
+    Econometrics, textual analysis, <abbr title="Natural language processing">NLP</abbr>, and machine learning.
+  </p>
+  <p>
+    <strong>Data:</strong>
+    Archival financial and economic data.
+  </p>
+  <hr>
+  <p>
+    <strong>Beyond Academia:</strong>
+    Animation, chess, and creative coding.
+  </p>
 </div>

@@ -2,7 +2,10 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header">
+  <article>
+  <div class="sunbringer-intro-grid">
+    <div class="sunbringer-intro-main">
+<header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
@@ -13,9 +16,10 @@ layout: default
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
   </header>
-
-  <article>
-    {% if page.profile %}
+<div class="clearfix">{{ content }}</div>
+    </div>
+    <aside class="sunbringer-intro-side">
+{% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
         {% if page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
@@ -38,7 +42,9 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+        </aside>
+  </div>
+
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
@@ -76,5 +82,17 @@ layout: default
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}
     {% endif %}
-  </article>
+  
+  <div class="sunbringer-blessing">
+  <div class="sunbringer-blessing-poem">
+    <span class="sunbringer-star sunbringer-star-blue" aria-hidden="true"></span>
+    <p>
+      May you wander far and free,<br>
+      with peaceful steps and eyes to see,<br>
+      and find new wonders endlessly.
+    </p>
+    <span class="sunbringer-star sunbringer-star-gold" aria-hidden="true"></span>
+  </div>
+</div>
+</article>
 </div>
